@@ -10,4 +10,3 @@ A blockchain is a type of distributed ledger, comprised of unchangable, digitall
 A blockchain is just one type of distributed ledger, not all distributed ledgers necessarily employ blocks or chain transactions.
 
 Although the term ‘blockchain’ is used more frequently than ‘distributed ledger’ in discussions, a blockchain is only one of the many types of data structures that provide secure and valid achievement of distributed consensus. The bitcoin blockchain, which uses ‘Proof-of-Work Mining’, is the most publicly proven method used to achieve distributed consensus. However, other forms of distributed ledger consensus exist such as Ethereum, Ripple, Hyperledger, MultiChain, Eris, and other private enterprise solutions.
- transactions. Thus, the blockchain is just a (big) file that 
