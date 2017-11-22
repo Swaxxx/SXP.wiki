@@ -1,3 +1,0 @@
-# EthereumJ
-
-# Geth
