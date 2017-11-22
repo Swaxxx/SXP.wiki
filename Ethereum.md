@@ -10,5 +10,5 @@ In Ethereum, the state is made up of objects called "Accounts". State transition
 
 Accounts are identified by 20 byte address.
 
-## Programming languages
+## Programming languages
 Smart contracts are high-level programming abstractions that are compiled down to EVM bytecode and deployed to the Ethereum blockchain for execution. They can be written in [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity) (a language library with similarities to C and JavaScript).
