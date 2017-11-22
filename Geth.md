@@ -11,7 +11,7 @@ The go-ethereum client is commonly referred to as geth, which is the the command
 
 See : http://ethdocs.org/en/latest/ethereum-clients/choosing-a-client.html
 
-## Links
+## Links
 * Website: http://ethereum.github.io/go-ethereum/
 * GitHub: https://github.com/ethereum/go-ethereum
 * Wiki: https://github.com/ethereum/go-ethereum/wiki/geth
