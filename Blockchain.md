@@ -25,6 +25,8 @@ The chance of finding the solution is so low that the when one is actually found
 
 The problem is that this is very energy intensive and has grown more so as the [Cryptocurrency](https://github.com/Swaxxx/SXP/wiki/Cryptocurrency) network has expanded and peta hashes of power have been directed at solving the hash rather than gighashes. 
 
+***
+
 # Blockchain synchronization : node types
 * Full node
 * Fast node
