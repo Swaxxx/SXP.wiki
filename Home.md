@@ -4,4 +4,4 @@ Study of an integration of an Ethereum Blockchain system in SXP project. See : h
 
 This work was realized in the context of the teaching unit Software Engineering.
 
-[Link Text](https://github.com/Swaxxx/SXP/wiki/Home)
+[Home](https://github.com/Swaxxx/SXP/wiki/Home)
