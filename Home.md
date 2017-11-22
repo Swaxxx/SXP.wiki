@@ -8,7 +8,6 @@ This work was realized in the context of the teaching unit Software Engineering.
    * [Ethereum](https://github.com/Swaxxx/SXP/wiki/Ethereum)
    * [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract)
    * [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity)
-   * [Ethereum Clients](https://github.com/Swaxxx/SXP/wiki/Ethereum-Clients)
    * [Geth](https://github.com/Swaxxx/SXP/wiki/Geth)
    * [Light Client](https://github.com/Swaxxx/SXP/wiki/Light-Client)
 
