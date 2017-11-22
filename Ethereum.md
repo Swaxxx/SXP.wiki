@@ -14,5 +14,5 @@ Accounts are identified by 20 byte address.
 Smart contracts are high-level programming abstractions that are compiled down to EVM bytecode and deployed to the Ethereum blockchain for execution. They can be written in [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity) (a language library with similarities to C and JavaScript).
 
 ## Some official links
-Official website : https://ethereum.org/
+Official website : https://ethereum.org
 Official documentation : http://ethdocs.org
