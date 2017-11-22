@@ -1,6 +1,6 @@
 # A distributed system
 
-## Definition of Distributed Ledger Definition (DLT)
+## Definition of Distributed Ledger
 A distributed ledger is a consensus of replicated, shared, and synchronized digital data geographically spread across multiple sites, countries, and/or institutions.
 
 ## Definition of Blockchain
