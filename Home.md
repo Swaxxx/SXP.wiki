@@ -17,5 +17,5 @@ This work was realized in the context of the teaching unit Software Engineering.
    * [Tests](https://github.com/Swaxxx/SXP/wiki/Tests)
 
 *  Contribute :
-   * [TODOs](https://github.com/Swaxxx/SXP/wiki/TODOs)
+   * [TODO](https://github.com/Swaxxx/SXP/wiki/TODO)
    * [User Manual](https://github.com/Swaxxx/SXP/wiki/User-Manual)
