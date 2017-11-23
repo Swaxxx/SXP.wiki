@@ -185,13 +185,12 @@ Copy past the string got Geth and you should see something like this (it can tak
 
 You can now test if your first contract works like this :
 
-`> greeter.address`
-
-`“0x...”`
-
-`> greeter.greet();`
-
-`“Hello world !”`
+```
+> greeter.address
+“0x...”
+> greeter.greet();
+“Hello world !”
+```
 
 ### Ether on testnet
 
