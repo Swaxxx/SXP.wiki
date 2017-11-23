@@ -29,4 +29,4 @@ This work was realized in the context of the teaching unit Software Engineering,
 
 *  Contribute :
    * [TODO](https://github.com/Swaxxx/SXP/wiki/TODO)
-   * [User Manual](https://github.com/Swaxxx/SXP/wiki/User-Manual)
+   * [User Manual : some tutorials)](https://github.com/Swaxxx/SXP/wiki/User-Manual)
