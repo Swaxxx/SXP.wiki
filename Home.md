@@ -1,8 +1,15 @@
-## **Context**
+## Purpose
+This is a R&D repository to study the integration of an Ethereum blockchain system in SXP project.
+See :
+* [SXP repository](https://github.com/pja35/SXP)
+* [SXP code Wiki](https://github.com/pja35/SXP/wiki)
+* [SXP philosophy Wiki](https://pja35.github.io/SXP/wiki/)
 
-Study of an integration of an Ethereum Blockchain system in SXP project. See : https://github.com/pja35/SXP and https://github.com/pja35/SXP/wiki.
+## Context
 
-This work was realized in the context of the teaching unit Software Engineering.
+This work was realized in the context of the teaching unit Software Engineering, in Computer Science M1 at Aix-Marseille Université.
+
+## Menu
 
 *  Overview of the environment : 
    * [Cryptocurrency](https://github.com/Swaxxx/SXP/wiki/Cryptocurrency)
