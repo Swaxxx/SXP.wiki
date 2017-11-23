@@ -35,7 +35,7 @@ The first two most used blockchains are Bitcoin and Ethereum. While Bitcoin is b
 
 # Blockchain synchronization : node types
 
-## Blockchain sizes
+## Blockchain sizes
 
 The strength of a blockchain system is the faith that no one can modify this file, because "all" users have it. However, the size of the complete file is too big for all users can download it quickly.
 
@@ -47,7 +47,7 @@ Some examples :
 
 Note that Ethereum chain size is bigger because there's the [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract) sizes.
 
-## Node types
+## Node types
 
 * A **full** node is a complete copy of the blockchain and is able to verify all transactions since the beginning.
 * A **Lightweight** node is only the a part of copy of the blockchain, in order that a light client, like a mobile app can use blockchain technology.
