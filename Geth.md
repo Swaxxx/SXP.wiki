@@ -19,7 +19,7 @@ See : http://ethdocs.org/en/latest/ethereum-clients/choosing-a-client.html
 
 # Some Tutorial
 
-## Installation
+## Installation
 
 ## Quick tutorial
 
