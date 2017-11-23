@@ -68,13 +68,10 @@ That’s it, Dev network is set up.
 
 We need to create an account to mine, and then get Ether.
 
-`> personal.newAccount()`
-
-`Passphrase:`
-
-`Repeat passphrase:`
-
-`“0x...”`
+`> personal.newAccount()
+Passphrase:
+Repeat passphrase:
+“0x...”`
 
 `> personal.listAccounts`
 
