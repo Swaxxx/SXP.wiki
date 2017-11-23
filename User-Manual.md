@@ -129,40 +129,52 @@ _Greeter contract_
 
 `contract mortal {`
 
- `/* Define variable owner of the type address*/`
- `address owner;`
+`   /* Define variable owner of the type address*/`
+`   address owner;`
 
- `/* this function is executed at initialization and sets the owner of the contract */`
+`   /* this function is executed at initialization and sets the owner of the contract */`
 
-`function mortal() { owner = msg.sender; }`
+`   function mortal() {`
 
-   `/* Function to recover the funds on the contract */`
+`      owner = msg.sender;`
 
-   `function kill() { if (msg.sender == owner) selfdestruct(owner); }`
+`   }`
+
+`   /* Function to recover the funds on the contract */`
+
+`   function kill() {`
+
+`      if (msg.sender == owner) {`
+
+`         selfdestruct(owner);` 
+
+`      }`
+
+`   }`
 
 `}`
 
 `contract greeter is mortal {`
 
- `/* define variable greeting of the type string */`
+`   /* define variable greeting of the type string */`
 
- `string greeting;`
+`   string greeting;`
 
- `/* this runs when the contract is executed */`
+`   /* this runs when the contract is executed */`
 
- `function greeter(string _greeting) public {`
+`   function greeter(string _greeting) public {`
 
-    `greeting = _greeting;`
+`      greeting = _greeting;`
 
- `}`
+`   }`
 
- `/* main function */`
+`   /* main function */`
 
- `function greet() constant returns (string) {`
+`   function greet() constant returns (string) {`
 
-    `return greeting;`
+`      return greeting;`
 
- `}`
+`   }`
 
 `}`
 
