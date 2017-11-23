@@ -14,4 +14,4 @@ Note that Ethereum chain size is bigger because there's the [Smart Contract](htt
 ## Node types
 
 * A **full** node is a complete copy of the blockchain and is able to verify all transactions since the beginning.
-* A **Lightweight** node is only the a part of copy of the blockchain, in order that a light client, like a mobile app can use blockchain technology.
+* A **lightweight** node is only the a part of copy of the blockchain, in order that a light client, like a mobile app can use blockchain technology.
