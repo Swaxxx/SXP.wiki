@@ -30,6 +30,19 @@ After your initial download of the blockchain using `geth` fast, you only run `g
 
 Note : The commands `geth --full`, `geth --fast` and `geth --light` are now (Geth v1.7.x) deprecated and it should replace respectively by `--syncmode "full"`, `--syncmode "fast"` and `--syncmode "light"`.
 
+To see how to sync blockchain with Geth, [see](https://github.com/Swaxxx/SXP/wiki/User-Manual#first-steps--play-with-geth).
+
+**Blockchain locations**
+
+The blockchain data, by default, is stored in the following locations :
+* Mac : ~/Library/Ethereum/chaindata
+* Linux : ~/.ethereum/chaindata
+* Windows : %APPDATA%\Ethereum\chaindata
+
+To reset the blockchain, delete the contents of the directory above, or move it to another location and when you avec usccessfully synced your data then delete the old copy.
+
+Once the data in the `chaindata` directory is removed, you should be able to use the fast sync mode again.
+
 ## Links
 * Website : http://ethereum.github.io/go-ethereum/
 * GitHub : https://github.com/ethereum/go-ethereum
