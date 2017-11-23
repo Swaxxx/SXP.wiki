@@ -22,4 +22,4 @@ sudo apt-get install ethereum
 
 # Tutorials
 ## [Tutorial : Mining and Smart Contract with Geth, in a test blockchain](https://github.com/Swaxxx/SXP/wiki/Tutorial-Geth)
-## [Tutorial Advanced tutorial : Deploy a Smart Contract from Java code with [Web3j](https://github.com/Swaxxx/SXP/wiki/Web3j)](https://github.com/Swaxxx/SXP/wiki/Tutorial-Web3j)
+## [Tutorial Advanced tutorial : Deploy a Smart Contract from Java code with Web3j(https://github.com/Swaxxx/SXP/wiki/Tutorial-Web3j)
