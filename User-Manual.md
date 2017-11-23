@@ -68,10 +68,13 @@ That’s it, Dev network is set up.
 
 We need to create an account to mine, and then get Ether.
 
-`> personal.newAccount()
-Passphrase:
+`> personal.newAccount()`
+
+`Passphrase:`
+
 Repeat passphrase:
-“0x...”`
+
+`“0x...”`
 
 `> personal.listAccounts`
 
@@ -110,7 +113,9 @@ Connect to the client that is running through the miner :
 `geth --datadir ./.ethereum/devnet --dev attach ipc:./.ethereum/devnet/geth.ipc`
 
 and then type like before how much Ether we have :
+
 `> eth.getBalance( eth.accounts[0] )`
+
 `<a big number>`
 
 ### Deploy a Smart Contract
@@ -121,29 +126,44 @@ The Greeter contract is the Ethereum Hello World. The contract is writing in [So
 
 _Greeter contract_
 `pragma solidity ^0.4.9;`
+
 `contract mortal {`
+
  `/* Define variable owner of the type address*/`
  `address owner;`
 
  `/* this function is executed at initialization and sets the owner of the contract */`
 
 `function mortal() { owner = msg.sender; }`
+
    `/* Function to recover the funds on the contract */`
+
    `function kill() { if (msg.sender == owner) selfdestruct(owner); }`
+
 `}`
 
 `contract greeter is mortal {`
+
  `/* define variable greeting of the type string */`
+
  `string greeting;`
+
  `/* this runs when the contract is executed */`
+
  `function greeter(string _greeting) public {`
+
     `greeting = _greeting;`
+
  `}`
 
  `/* main function */`
+
  `function greet() constant returns (string) {`
+
     `return greeting;`
+
  `}`
+
 `}`
 
 To compile our Smart Contract, there's two way :
@@ -160,14 +180,21 @@ It will be automatically compiled. Copy the text from the right titled 'Web3 dep
 You should replace the `/* var of type uint8 here */ ;` with your text like `Hello world !` and replace contract name as you want.
 
 Copy past the string got Geth and you should see something like this (it can take up to a minute for the 'mined' response, so be patient) :
+
 `undefined`
+
 `> null [object Object]`
+
 `Contract mined! address: 0x... transactionHash: 0x...`
 
 You can now test if your first contract works like this :
+
 `> greeter.address`
+
 `“0x...”`
+
 `> greeter.greet();`
+
 `“Hello world !”`
 
 ### Ether on testnet
