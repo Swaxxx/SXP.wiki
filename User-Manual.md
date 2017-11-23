@@ -11,13 +11,12 @@ If you haven't used Linux before, don't worry, you'll use the command line and o
 It’s free and pretty easy to setup an [Oracle VM using Ubuntu](https://askubuntu.com/questions/142549/how-to-install-ubuntu-on-virtualbox) on Windows. When you do it, make sure you allocate at least 150GB of virtual hard drive because the Ethereum node will take a lot of this. Also install the [guest additions](https://askubuntu.com/questions/22743/how-do-i-install-guest-additions-in-a-virtualbox-vm). If you already have VM installed, you are probably don't give enough space so you’ll you need to [resize the virtual drive](https://askubuntu.com/questions/101715/resizing-virtual-drive).
 
 ## Ethereum
-`sudo apt-get install software-properties-common`
-
-`sudo add-apt-repository -y ppa:ethereum/ethereum`
-
-`sudo apt-get update`
-
-`sudo apt-get install ethereum`
+```
+sudo apt-get install software-properties-common
+sudo add-apt-repository -y ppa:ethereum/ethereum
+sudo apt-get update
+sudo apt-get install ethereum
+```
 
 # Tutorials
 
@@ -54,13 +53,17 @@ Untils it finised, we will go to **Dev** network to make some test.
 
 ### Setting up Dev
 
-`cd ~`
-`geth --datadir ./.ethereum/devnet --dev console`
+```
+cd ~
+geth --datadir ./.ethereum/devnet --dev console
+```
 
 You’ll see there are no blocks syncing :
 
-`> web3.eth.blockNumber`
-`0`
+```
+> web3.eth.blockNumber
+0
+```
 
 That’s it, Dev network is set up.
 
@@ -68,17 +71,14 @@ That’s it, Dev network is set up.
 
 We need to create an account to mine, and then get Ether.
 
-`> personal.newAccount()`
-
-`Passphrase:`
-
+```
+> personal.newAccount()
+Passphrase:
 Repeat passphrase:
-
-`“0x...”`
-
-`> personal.listAccounts`
-
-`[“0x...”]`
+“0x...”
+> personal.listAccounts
+[“0x...”]
+```
 
 Don't loose your passphrase or your account will be lost !
 
@@ -114,9 +114,10 @@ Connect to the client that is running through the miner :
 
 and then type like before how much Ether we have :
 
-`> eth.getBalance( eth.accounts[0] )`
-
-`<a big number>`
+```
+> eth.getBalance( eth.accounts[0] )
+<a big number>
+```
 
 ### Deploy a Smart Contract
 
@@ -125,7 +126,7 @@ The Greeter contract is the Ethereum Hello World. The contract is writing in [So
 
 
 _Greeter contract_
-```
+```js
 pragma solidity ^0.4.9;
 contract mortal {
     /* Define variable owner of the type address*/
