@@ -11,10 +11,10 @@ If you haven't used Linux before, don't worry, you'll use the command line and o
 It’s free and pretty easy to setup an [Oracle VM using Ubuntu](https://askubuntu.com/questions/142549/how-to-install-ubuntu-on-virtualbox) on Windows. When you do it, make sure you allocate at least 150GB of virtual hard drive because the Ethereum node will take a lot of this. Also install the [guest additions](https://askubuntu.com/questions/22743/how-do-i-install-guest-additions-in-a-virtualbox-vm). If you already have VM installed, you are probably don't give enough space so you’ll you need to [resize the virtual drive](https://askubuntu.com/questions/101715/resizing-virtual-drive).
 
 ## Ethereum
-sudo apt-get install software-properties-common
-sudo add-apt-repository -y ppa:ethereum/ethereum
-sudo apt-get update
-sudo apt-get install ethereum
+`sudo apt-get install software-properties-common`
+`sudo add-apt-repository -y ppa:ethereum/ethereum`
+`sudo apt-get update`
+`sudo apt-get install ethereum`
 
 # Tutorials
 
