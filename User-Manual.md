@@ -18,7 +18,7 @@ sudo apt-get install ethereum
 
 # Tutorials
 
-## First steps : play with Geth
+## First steps : play with Geth
 
 ## Quick tutorial : get your own private blockchain for testing purpose
 
