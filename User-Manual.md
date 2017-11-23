@@ -1,9 +1,25 @@
 # What we need
+** `ethereum` package : to create a wallet and download an [Ethereum](https://github.com/Swaxxx/SXP/wiki/Solidity) [blockchain](https://github.com/Swaxxx/SXP/wiki/Ethereum).
+** A [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity) compiler to compile our [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract).
+** Linux (preferably a Debian distribution) : because a lot of the examples are for this set up. 
 
 # Installation
 
+## Linux
+If you haven't used Linux before, don't worry, you'll use the command line and only need to know a few commands.
+
+It’s free and pretty easy to setup an [Oracle VM using Ubuntu](https://askubuntu.com/questions/142549/how-to-install-ubuntu-on-virtualbox) on Windows. When you do it, make sure you allocate at least 150GB of virtual hard drive because the Ethereum node will take a lot of this. Also install the [guest additions](https://askubuntu.com/questions/22743/how-do-i-install-guest-additions-in-a-virtualbox-vm). If you already have VM installed, you are probably don't give enough space so you’ll you need to [resize the virtual drive](https://askubuntu.com/questions/101715/resizing-virtual-drive).
+
+## Ethereum
+sudo apt-get install software-properties-common
+sudo add-apt-repository -y ppa:ethereum/ethereum
+sudo apt-get update
+sudo apt-get install ethereum
+
 # Tutorials
 
-## Quick tutorial : 
+## First steps : play with Geth
 
-## Advanced tutorial : 
+## Quick tutorial : get your own private blockchain for testing purpose
+
+## Advanced tutorial : deploy a Smart Contract from Java code with [Web3j](https://github.com/Swaxxx/SXP/wiki/Web3j)
