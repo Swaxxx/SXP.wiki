@@ -21,14 +21,14 @@ The first blockchain was the Bitcoin blockchain and it's name is Blockchain, but
 ## Blockchain Mining
 Mining refers to the distributed computational review process performed on each "block" of data in a "block-chain". This allows for achievement of consensus in an environment where neither party knows or trusts eachother.
 
-## Definition of Proof-of-Work Mining
+## Definition of Proof-of-Work Mining
 Proof of work is the competition encouraged by miners to find the correct hash.
 
 The chance of finding the solution is so low that the when one is actually found this is considered proof that the miner has done the work and so deserves the block reward.
 
 The problem is that this is very energy intensive and has grown more so as the [Cryptocurrency](https://github.com/Swaxxx/SXP/wiki/Cryptocurrency) network has expanded and peta hashes of power have been directed at solving the hash rather than gighashes. 
 
-## What blockchain choose ?
+## What blockchain choose ?
 The first two most used blockchains are Bitcoin and Ethereum. While Bitcoin is bigger, it's less vulnerable to the 51% attack (see : https://www.investopedia.com/terms/1/51-attack.asp), but Ethereum have the possibility of using [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract), so that's the reason this one was choose by the leaders of SXP project.
 
 ***
