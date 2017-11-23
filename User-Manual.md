@@ -23,6 +23,8 @@ It’s free and pretty easy to setup an [Oracle VM using Ubuntu](https://askubun
 
 ## First steps : play with Geth
 
+
+
 ## Quick tutorial : get your own private blockchain for testing purpose
 
 ## Advanced tutorial : deploy a Smart Contract from Java code with [Web3j](https://github.com/Swaxxx/SXP/wiki/Web3j)
