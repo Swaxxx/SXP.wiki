@@ -14,6 +14,8 @@ This work was realized in the context of the teaching unit Software Engineering,
 *  Overview of the environment : 
    * [Cryptocurrency](https://github.com/Swaxxx/SXP/wiki/Cryptocurrency)
    * [Blockchain](https://github.com/Swaxxx/SXP/wiki/Blockchain)
+   * [Mining](https://github.com/Swaxxx/SXP/wiki/Mining)
+   * [Blockchain synchronization](https://github.com/Swaxxx/SXP/wiki/Blockchain-synchronization)
    * [Ethereum](https://github.com/Swaxxx/SXP/wiki/Ethereum)
    * [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract)
    * [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity)
