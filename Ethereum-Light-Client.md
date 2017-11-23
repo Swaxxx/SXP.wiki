@@ -7,5 +7,6 @@ The purpose of the light client protocol is to allow users in low-capacity envir
 * https://github.com/ethereum/wiki/wiki/Light-client-protocol
 
 ### Ethereum Go with Geth (more in details)
+
 * https://github.com/zsfelfoldi/go-ethereum/wiki/Light-Ethereum-Subprotocol-%28LES%29
 * https://github.com/zsfelfoldi/go-ethereum/wiki/Client-Side-Flow-Control-model-for-the-LES-protocol
