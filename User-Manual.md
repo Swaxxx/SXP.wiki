@@ -1,7 +1,7 @@
 # What we need
+* Linux (preferably a Debian distribution) : because a lot of the examples are for this set up. 
 * `ethereum` package : to create a wallet and download an [Ethereum](https://github.com/Swaxxx/SXP/wiki/Solidity) [blockchain](https://github.com/Swaxxx/SXP/wiki/Ethereum).
 * A [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity) compiler to compile our [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract).
-* Linux (preferably a Debian distribution) : because a lot of the examples are for this set up. 
 
 # Installation
 
@@ -12,8 +12,11 @@ It’s free and pretty easy to setup an [Oracle VM using Ubuntu](https://askubun
 
 ## Ethereum
 `sudo apt-get install software-properties-common`
+
 `sudo add-apt-repository -y ppa:ethereum/ethereum`
+
 `sudo apt-get update`
+
 `sudo apt-get install ethereum`
 
 # Tutorials
