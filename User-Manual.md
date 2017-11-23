@@ -1,6 +1,6 @@
 # What we need
 * Linux (preferably a Debian distribution) : because a lot of the examples are for this set up. 
-* `ethereum` package : to create a wallet and download an [Ethereum](https://github.com/Swaxxx/SXP/wiki/Solidity) [blockchain](https://github.com/Swaxxx/SXP/wiki/Ethereum).
+* `ethereum` package : to create a wallet and download an [Ethereum](https://github.com/Swaxxx/SXP/wiki/Solidity) [blockchain](https://github.com/Swaxxx/SXP/wiki/Ethereum) with **Geth version 1.7.x**.
 * A [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity) compiler to compile our [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract).
 
 # Installation
@@ -21,34 +21,48 @@ It’s free and pretty easy to setup an [Oracle VM using Ubuntu](https://askubun
 
 # Tutorials
 
-## First steps : play with Geth
+## Tutorial : Mining and Smart Contract with Geth, in a test blockchain
 
-### Syncing for the first time
+### Question : why using test blockchain and not the real one ?
 
-In a console, run the command :
+Let's answer to this question with a presentation of some various networks that Geth can works with :
+* Main : Full full network. Needs real Ether which can take a long time to mine. Takes hours to a fast sync for the first time.
+* Testnet : Test network which you can get free Ether or mine it quickly. Takes hours to do a fast sync for the first time.
+* Dev : Local network which you can mine on very quickly (almost immediately). No sync required so you can start working quickly. Downside is that it would not have any contracts that are deployed by Ethereum or other developers.
 
-`geth --syncmode "fast" console`
+You can't mine in main network with a basic computer, nor than a gaming one.
+For more informations see :
+* https://motherboard.vice.com/en_us/article/59zdjq/an-idiots-guide-to-building-an-ethereum-mining-rig
+* https://www.cryptocompare.com/mining/guides/how-to-build-an-ethereum-mining-rig
 
-You can change the `syncmode` as specified [here](https://github.com/Swaxxx/SXP/wiki/Geth#blockchain-sync-node).
+### Setting up Testnet to sync
+
+Let's set up Testnet to sync and in the meantime we can set up Dev to on our first contract.
+
+Open a new terminal and type :
+
+`geth --testnet --syncmode "fast" --cache=512 console`
+
+This will start Geth up in fast sync mode and it will start downloading the Blockchain. It has completed the sync when it has downloaded the latest header. You can check the latest header on the testnet here and then run this command in the geth console :
+`> web3.eth.blockNumber`
+
+You can increase the cache size if you have enough RAM in order to reduce sync time.
+Also, you can change the `syncmode` as specified [here](https://github.com/Swaxxx/SXP/wiki/Geth#blockchain-sync-node).
 The `console` parameter will start after the sync an interactive JavaScript environment.
 
-You can attach an other console when typing the following command :
+Untils it finised, we will go to **Dev** network to make some test.
 
-`geth attach`
+### Setting up Dev
 
-You don't need the `--rpc` flags for this as communication between these two `geth` instances will be done over the IPC protocol. The IPC protocol only runs within the local computer through a file descriptor. The RPC protocol can be used for communication across different computers.
+`cd ~`
+`geth --datadir ./.ethereum/devnet --dev console`
 
-https://github.com/Swaxxx/SXP/wiki/Geth#blockchain-sync-node
+You’ll see there are no blocks syncing :
 
-### Syncing after the first time
+`> web3.eth.blockNumber`
+`0`
 
-In console #1, run the command:
-
-`geth console`
-
-In console #2, run the following command to attach to the geth console instance above:
-
-`geth attach`
+That’s it, Dev network is set up.
 
 ### Account creation
 
@@ -57,9 +71,9 @@ We need to create an account to mine, and then get Ether.
 `> personal.newAccount()`
 `Passphrase:`
 `Repeat passphrase:`
-`“0xfd8547ebc55618de2daa43fa78d683c81968c3a9”`
+`“0x...”`
 `> personal.listAccounts`
-`[“0xfd8547ebc55618de2daa43fa78d683c81968c3a9”]`
+`[“0x...”]`
 
 Don't loose your passphrase or your account will be lost !
 
@@ -72,30 +86,6 @@ So we can check how much Ether we have like this :
 The answer is 0. To get Ether, we have to mine, even in a test environment.
 
 `> exit`
-
-***
-
-## Quick tutorial : get your own private test blockchain for testing purpose
-
-### Question : why using test blockchain and not the real one ?
-
-Let's answer to this question with a presentation of some various networks that Geth can works with :
-* Main : Full full network. Needs real Ether which can take a long time to mine. Takes hours to a fast sync for the first time.
-* Testnet : Test network which you can get free Ether or mine it quickly. Takes hours to do a fast sync for the first time.
-* Dev : Local network which you can mine on very quickly (almost immediately). No sync required so you can start working quickly. Downside is that it would not have any contracts that are deployed by Ethereum or other developers.
-
-### Setting up Testnet to sync
-
-Let's set up Testnet to sync and in the meantime we can set up Dev to on our first contract.
-
-Open a new terminal and type :
-
-`geth --testnet --fast --cache=512 console`
-
-This will start Geth up in fast sync mode and it will start downloading the Blockchain. It has completed the sync when it has downloaded the latest header. You can check the latest header on the testnet here and then run this command in the geth console :
-`> web3.eth.blockNumber`
-
-You can increase the cache size if you have enough RAM in order to reduce sync time.
 
 ### Mining
 
@@ -121,6 +111,67 @@ and then type like before how much Ether we have :
 `> eth.getBalance( eth.accounts[0] )`
 `<a big number>`
 
+### Deploy a Smart Contract
+
+The Greeter contract is the Ethereum Hello World. The contract is writing in [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity).
+
+
+
+_Greeter contract_
+`pragma solidity ^0.4.9;`
+`contract mortal {`
+ `/* Define variable owner of the type address*/`
+ `address owner;`
+
+ `/* this function is executed at initialization and sets the owner of the contract */`
+
+`function mortal() { owner = msg.sender; }`
+   `/* Function to recover the funds on the contract */`
+   `function kill() { if (msg.sender == owner) selfdestruct(owner); }`
+`}`
+
+`contract greeter is mortal {`
+ `/* define variable greeting of the type string */`
+ `string greeting;`
+ `/* this runs when the contract is executed */`
+ `function greeter(string _greeting) public {`
+    `greeting = _greeting;`
+ `}`
+
+ `/* main function */`
+ `function greet() constant returns (string) {`
+    `return greeting;`
+ `}`
+`}`
+
+To compile our Smart Contract, there's two way :
+* Use `solc` compiler.
+* Use Ethereum online compiler called Remix.
+
+We choose the second way as it's more simple to use.
+
+Go to [link](https://ethereum.github.io/browser-solidity/#version=soljson-v0.4.18+commit.9cf6e910.js)
+
+and copy our contract.
+
+It will be automatically compiled. Copy the text from the right titled 'Web3 deploy' in 'details' to a text file.
+You should replace the `/* var of type uint8 here */ ;` with your text like `Hello world !` and replace contract name as you want.
+
+Copy past the string got Geth and you should see something like this (it can take up to a minute for the 'mined' response, so be patient) :
+`undefined`
+`> null [object Object]`
+`Contract mined! address: 0x... transactionHash: 0x...`
+
+You can now test if your first contract works like this :
+`> greeter.address`
+`“0x...”`
+`> greeter.greet();`
+`“Hello world !”`
+
+### Ether on testnet
+
+If testnet has finised its sync, you can repeat the previous operations on it !
+
 ***
 
-## Advanced tutorial : deploy a Smart Contract from Java code with [Web3j](https://github.com/Swaxxx/SXP/wiki/Web3j)
+## Advanced tutorial : Deploy a Smart Contract from Java code with [Web3j](https://github.com/Swaxxx/SXP/wiki/Web3j)
