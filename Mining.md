@@ -1,4 +1,4 @@
-# Mining
+## What is it ?
 
 You should now have understood that the Blockchain was designed to be a secured ecosystem. Aside to the private/public pair of keys system that prevent an user to usurp the identity of another one and send transactions in his name, the Blockchain works on a process called Mining.
 
