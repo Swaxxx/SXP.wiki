@@ -125,60 +125,41 @@ The Greeter contract is the Ethereum Hello World. The contract is writing in [So
 
 
 _Greeter contract_
+```
+pragma solidity ^0.4.9;
+contract mortal {
+    /* Define variable owner of the type address*/
+    address owner;
 
-`pragma solidity ^0.4.9;`
+    /* this function is executed at initialization and sets the owner of the contract */
+    function mortal() {
+       owner = msg.sender;
+    }
 
-`contract mortal {`
+    /* Function to recover the funds on the contract */
+    function kill() {
+        if (msg.sender == owner) {
+            selfdestruct(owner);
+        }
+    }
+}
 
-    `/* Define variable owner of the type address*/`
+contract greeter is mortal {
 
-`   address owner;`
+    /* define variable greeting of the type string */
+    string greeting;
 
-`   /* this function is executed at initialization and sets the owner of the contract */`
+    /* this runs when the contract is executed */
+    function greeter(string _greeting) public {
+        greeting = _greeting;
+    }
 
-`   function mortal() {`
-
-`      owner = msg.sender;`
-
-`   }`
-
-`   /* Function to recover the funds on the contract */`
-
-`   function kill() {`
-
-`      if (msg.sender == owner) {`
-
-`         selfdestruct(owner);` 
-
-`      }`
-
-`   }`
-
-`}`
-
-`contract greeter is mortal {`
-
-`   /* define variable greeting of the type string */`
-
-`   string greeting;`
-
-`   /* this runs when the contract is executed */`
-
-`   function greeter(string _greeting) public {`
-
-`      greeting = _greeting;`
-
-`   }`
-
-`   /* main function */`
-
-`   function greet() constant returns (string) {`
-
-`      return greeting;`
-
-`   }`
-
-`}`
+    /* main function */
+    function greet() constant returns (string) {
+        return greeting;`
+    }
+}
+```
 
 To compile our Smart Contract, there's two way :
 * Use `solc` compiler.
