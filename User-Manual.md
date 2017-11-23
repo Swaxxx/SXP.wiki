@@ -130,7 +130,7 @@ _Greeter contract_
 
 `contract mortal {`
 
-   `/* Define variable owner of the type address*/`
+`    /* Define variable owner of the type address*/`
 
 `   address owner;`
 
