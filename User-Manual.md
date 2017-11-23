@@ -73,6 +73,8 @@ The answer is 0. To get Ether, we have to mine, even in a test environment.
 
 `> exit`
 
+***
+
 ## Quick tutorial : get your own private test blockchain for testing purpose
 
 ### Question : why using test blockchain and not the real one ?
@@ -119,5 +121,6 @@ and then type like before how much Ether we have :
 `> eth.getBalance( eth.accounts[0] )`
 `<a big number>`
 
+***
 
 ## Advanced tutorial : deploy a Smart Contract from Java code with [Web3j](https://github.com/Swaxxx/SXP/wiki/Web3j)
