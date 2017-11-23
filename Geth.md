@@ -13,9 +13,22 @@ See : http://ethdocs.org/en/latest/ethereum-clients/choosing-a-client.html
 
 ## Blockchain sync node
 Geth can sync blockchain with three different modes :
-* full : It download the full blockchain copy
-* fast : Instead of processing the entire block-chain one link at a time, and replay all transactions that ever happened in history, fast syncing downloads the transaction receipts along the blocks, and pulls an entire recent state database.
-* light : see [Ethereum Light Client](https://github.com/Swaxxx/SXP/wiki/Ethereum-Light-Client)
+* `full` : It download the full blockchain copy
+* `fast` : Instead of processing the entire block-chain one link at a time, and replay all transactions that ever happened in history, fast syncing downloads the transaction receipts along the blocks, and pulls an entire recent state database.
+* `light` : see [Ethereum Light Client](https://github.com/Swaxxx/SXP/wiki/Ethereum-Light-Client)
+
+### `fast` behaviors
+You should only need to run `geth` in `fast` mode for the first time. The fast option will not sync the blocks any faster after the first time.
+
+When you run `geth` for the first time without the `fast` parameter, `geth` may take a few days to download the blockchain from other computers over the Internet - this time depends on the speed of your network connection and your computer CPU. 
+
+If you do use geth fast for the first time in your fresh installation, geth fast will take several hours to download the blockchain - again this would depend on your network connection and your CPU.
+
+After your initial download of the blockchain using geth fast, you only run geth without the fast parameter. The synching now will be fast as only the new blocks need to be download from other Ethereum nodes over the Internet and they are being produced at an average rate of about one block every 14 to 15 seconds.
+
+geth fast is **NOT** for mining. It is just the first step of downloading a copy of the blockchain. You will subsequently need a continuously syncing copy of the blockchain if you want to mine.
+
+Note : The commands `geth --full`, `geth --fast` and `geth --light` are now (Geth v1.7.x) deprecated and it should replace respectively by `--syncmode "full"`, `--syncmode "fast"` and `--syncmode "light"`.
 
 ## Links
 * Website : http://ethereum.github.io/go-ethereum/
