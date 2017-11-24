@@ -3,9 +3,9 @@
 ## Prerequisites
 
 For the demo the following components are assumed to be correctly installed :
-* Java 8
-* Maven 3.x
-* Docker 1.x
+* Java 8 to compile the Web3j lib,
+* Maven 3.x to compile the project,
+* Docker 1.x to virtualize Geth.
 
 ## Compile Dockerfile
 
