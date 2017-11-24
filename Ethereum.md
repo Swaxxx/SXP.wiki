@@ -16,3 +16,4 @@ Smart contracts are high-level programming abstractions that are compiled down t
 ## Some official links
 * Official website : https://ethereum.org
 * Official documentation : http://ethdocs.org
+* Official real time Charts : https://etherscan.io/charts
