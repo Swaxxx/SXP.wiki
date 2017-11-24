@@ -9,6 +9,8 @@ For the demo the following components are assumed to be correctly installed :
 
 ## Compile Dockerfile
 
+First, download the folder `SXP/DemoWeb3j`.
+
 A Dockerfile is provided to build an image that can be executed locally and in offline mode.
 
 This is very useful for development and testing of blockchain applications locally and without any external dependencies like a working Wifi connection.
