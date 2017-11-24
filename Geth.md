@@ -32,7 +32,13 @@ Note : The commands `geth --full`, `geth --fast` and `geth --light` are now (Get
 
 To see how to sync blockchain with Geth, [see](https://github.com/Swaxxx/SXP/wiki/User-Manual#first-steps--play-with-geth).
 
-**Blockchain locations**
+### `light` behavior
+As it's said in the documentation and when light sync is started, the light node is an experimental feature, so it comes with some issues.
+
+* If the sync is interrupted before the end, you have to clean the database before restart, or it will not re-sync anymore.
+* On slow machines the sync never finished : it delete some part of the blockchain and restart.  
+
+## Blockchain locations
 
 The blockchain data, by default, is stored in the following locations :
 * Mac : ~/Library/Ethereum/chaindata
