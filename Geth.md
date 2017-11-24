@@ -8,7 +8,7 @@ The go-ethereum client is commonly referred to as geth, which is the the command
 * and much much more
 
 ## Choosing a client
-
+de
 See : http://ethdocs.org/en/latest/ethereum-clients/choosing-a-client.html
 
 ## Blockchain sync node
@@ -49,6 +49,7 @@ And then, the folder Ethereum ou .ethereum can contains one of the following :
 * geth/chaindataType,
 * devnet/geth/chaindataType,
 * testnet/geth/chaindataType,
+
 where chaindataType is chaindata or lightchaindata, depending of the sync mode.
 
 To reset the blockchain, delete the contents of the directory above, or move it to another location and when you avec usccessfully synced your data then delete the old copy.
