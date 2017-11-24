@@ -78,7 +78,6 @@ java -jar target/DemoWeb3j-1.0-SNAPSHOT.jar
 The above command runs class ```HelloWorld``` with default parameters (Port=8545 and IP=localhost). 
 Connecting to the Geth container the expected output of the command looks like this.
 
-```
 ## Create the Contract Wrapper Class
 
 When changing the greeter smart contract (file ```src/main/resources/greeter.sol```) it will be necessary to re-generate the Java contract wrapper class ```Greeter```. This can be done by running ```CompileDemo``` as shown in the screenshot below.
