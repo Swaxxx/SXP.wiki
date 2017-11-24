@@ -10,7 +10,9 @@ The strength of a blockchain system is the faith that no one can modify this fil
 * Ethereum main blockchain in light mode size and time : ~1.8GB in 4 hours (source : personal test)
 * Ethereum testnet blockchain in light mode size and time : ~800MO in ~ 1h30m (source : personal test)
 
-Note that Ethereum chain size is bigger because there's the [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract) sizes.
+## Note
+* Ethereum chain size is bigger because there's the [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract) sizes.
+* Blockchains can be copied between computers and OS. But they must not be modified or they will be corrupted.
 
 ## Node types
 
