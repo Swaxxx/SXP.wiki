@@ -41,9 +41,15 @@ As it's said in the documentation and when light sync is started, the light node
 ## Blockchain locations
 
 The blockchain data, by default, is stored in the following locations :
-* Mac : ~/Library/Ethereum/chaindata
-* Linux : ~/.ethereum/chaindata
-* Windows : %APPDATA%\Ethereum\chaindata
+* Mac : ~/Library/Ethereum/
+* Linux : ~/.ethereum/
+* Windows : %APPDATA%\Ethereum\
+
+And then, the folder Ethereum ou .ethereum can contains one of the following :
+* geth/chaindataType,
+* devnet/geth/chaindataType,
+* testnet/geth/chaindataType,
+where chaindataType is chaindata or lightchaindata, depending of the sync mode.
 
 To reset the blockchain, delete the contents of the directory above, or move it to another location and when you avec usccessfully synced your data then delete the old copy.
 
