@@ -3,7 +3,7 @@
 * `ethereum` package : to create a wallet and download an [Ethereum](https://github.com/Swaxxx/SXP/wiki/Solidity) [blockchain](https://github.com/Swaxxx/SXP/wiki/Ethereum) with **Geth version 1.7.x**.
 * A [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity) compiler to compile our [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract).
 
-# Installation
+# Linux Installation
 
 ## Linux
 If you haven't used Linux before, don't worry, you'll use the command line and only need to know a few commands.
@@ -17,6 +17,10 @@ sudo add-apt-repository -y ppa:ethereum/ethereum
 sudo apt-get update
 sudo apt-get install ethereum
 ```
+
+# Windows Installation
+* Download Geth 1.7.x for Windows from https://geth.ethereum.org/downloads/
+* Install Geth
 
 ***
 
