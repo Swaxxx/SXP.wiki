@@ -9,4 +9,5 @@ A Smart Contract is a specific type of contract which you can deploy on a blockc
 ## Tutorials
 
 * In the [Geth tutorial](https://github.com/Swaxxx/SXP/wiki/Tutorial-Geth) we show you [how to deploy](https://github.com/Swaxxx/SXP/wiki/Tutorial-Geth#deploy-a-smart-contract) a Smart Contract in our simple tutorial.
+* Explanations of how Smart Contract worked [here](http://solidity.readthedocs.io/en/develop/introduction-to-smart-contracts.html).
 * A more complex (and official) tutorial to use transaction in the Smart Contract [here](https://github.com/ethereum/go-ethereum/wiki/Contracts-and-Transactions).
