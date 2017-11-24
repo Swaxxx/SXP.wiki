@@ -1,6 +1,6 @@
 # Tutorial : Deploy a Smart Contract from Java code with [Web3j](https://github.com/Swaxxx/SXP/wiki/Web3j)
 
-## Prerequsites
+## Prerequisites
 
 For the demo the following components are assumed to be correctly installed :
 * Java 8
