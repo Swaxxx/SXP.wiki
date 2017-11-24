@@ -8,7 +8,6 @@ The go-ethereum client is commonly referred to as geth, which is the the command
 * and much much more
 
 ## Choosing a client
-de
 See : http://ethdocs.org/en/latest/ethereum-clients/choosing-a-client.html
 
 ## Blockchain sync node
@@ -35,7 +34,8 @@ To see how to sync blockchain with Geth, [see](https://github.com/Swaxxx/SXP/wik
 ### `light` behavior
 As it's said in the documentation and when light sync is started, the light node is an experimental feature, so it comes with some issues.
 
-* If the sync is interrupted before the end, you have to clean the database before restart, or it will not re-sync anymore.
+* If you have the error message `Failed to retrieve current release`, it doesn't means that the blockchain is corrupted and your not stuck at `IPC endpoint opened` : sometimes it just takes time to begin sync (between 2 and 20 minutes for me, depending of the blockchain).
+* If the sync is interrupted before the end, sometimes you have to clean the database before restart, or it will not re-sync anymore.
 * On slow machines the sync never finished : it delete some part of the blockchain and restart.  
 
 ## Blockchain locations
