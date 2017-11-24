@@ -21,6 +21,7 @@ This work was realized in the context of the teaching unit Software Engineering,
    * [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity)
    * [Geth](https://github.com/Swaxxx/SXP/wiki/Geth)
    * [Light Client](https://github.com/Swaxxx/SXP/wiki/Light-Client)
+   * [Ethereum Light Client](https://github.com/Swaxxx/SXP/wiki/Ethereum-Light-Client)
 
 *  Understand the code :
    * [Architecture](https://github.com/Swaxxx/SXP/wiki/Architecture)
