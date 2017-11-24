@@ -1,13 +1,15 @@
-## Definition of Blockchain
-A blockchain is a type of distributed ledger, comprised of unchangable, digitally recorded data in packages called blocks. A distributed ledger is a consensus of replicated, shared, and synchronized digital data geographically spread across multiple sites, countries, and/or institutions.
+## Overview
 
-## Blockchain vs. Distributed Ledger : What is the difference between the two ?
-A blockchain is just one type of distributed ledger, not all distributed ledgers necessarily employ blocks or chain transactions.
+The technology concept behind the blockchain is similar to that of a database, except that the way you interact with that database is different. The blockchain technology will change the way future applications will be developed and is articulated around some key concepts :
 
-Although the term ‘blockchain’ is used more frequently than ‘distributed ledger’ in discussions, a blockchain is only one of the many types of data structures that provide secure and valid achievement of distributed consensus. The bitcoin blockchain, which uses ‘Proof-of-Work Mining’, is the most publicly proven method used to achieve distributed consensus. However, other forms of distributed ledger consensus exist such as [Ethereum](https://github.com/Swaxxx/SXP/wiki/Ethereum), Ripple, Hyperledger, MultiChain, Eris, and other private enterprise solutions.
+## The blockchain itself
+A blockchain is like a place where you store any data semi-publicly in a linear container space (the block). Anyone can verify that you’ve placed that information because the container has your signature on it, but only you (or a program) can unlock what’s inside the container because only you hold the private keys to that data, securely. The blockchain can also be seen as a software design approach that binds a number of peer computers together that commonly obey the same “consensus” process for releasing or recording what information they hold, and where all related interactions are verified by cryptography.
 
-## Proof of work
+## Decentralization
+A decentralized scheme transfers authority and trust to a decentralized virtual network and enables its nodes to continuously and sequentially record transactions on a public “block,” creating a unique “chain”: the blockchain. Each successive block contains a “hash” (a unique fingerprint) of the previous code; therefore, cryptography (via hash codes) is used to secure the authentication of the transaction source and removes the need for a central intermediary. The combination of cryptography and blockchain technology together ensures there is never a duplicate recording of the same transaction.
+
+## Trusted Computing
+When you combine the concepts behind the blockchain, decentralized consensus, and smart contracts, you realize they are enabling the spread of resources and transactions laterally in a flat, peer-to-peer manner, and in doing that, they are enabling computers to trust one another at a deep level. Whereas institutions and central organizations were necessary as trusted authorities, a certain number of their central functions can be codified via smart contracts that are governed by decentralized consensus on a blockchain. Namely, due to the blockchain's role as the unequivocal validator of transactions, each peer can proceed and trust one another because the rules of trust, compliance, authority, governance, contracts, law, and agreements live on top of the technology.
+
+## Proof of Work
 At the heart of a blockchain’s operations is the key concept of “proof-of-work”. This concept can be seen as a “right” to participate in the blockchain system. It is manifested as a “big enough hurdle” that prevents users from changing records on the blockchain without re-doing the proof of work. So, proof of work is a key building block because it cannot be “undone,” and it is secured via the strengths of cryptographic hashes that ensure its authenticity.
-
-## Note
-The first blockchain was the Bitcoin blockchain and it's name is Blockchain, but it should not be confused with the blockchain system in general.
