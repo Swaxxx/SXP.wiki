@@ -153,11 +153,11 @@ You should replace the `/* var of type uint8 here */ ;` with your text like `Hel
 
 Copy past the string got Geth and you should see something like this (it can take up to a minute for the 'mined' response, so be patient) :
 
-`undefined`
-
-`> null [object Object]`
-
-`Contract mined! address: 0x... transactionHash: 0x...`
+```
+undefined
+> null [object Object]
+Contract mined! address: 0x... transactionHash: 0x...
+```
 
 You can now test if your first contract works like this :
 
