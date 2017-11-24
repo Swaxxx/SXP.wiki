@@ -10,8 +10,8 @@ The first step to understand both how Smart Contract and Solidity is the study t
 ## Compile Solidity code
 To compile our Smart Contract, there's two way :
 
-* Use solc compiler. See : https://www.npmjs.com/package/solc
-* Use Ethereum online compiler called Remix. See : https://ethereum.github.io/browser-solidity/#version=soljson-v0.4.18+commit.9cf6e910.js
+* Use solc compiler. See [here](https://www.npmjs.com/package/solc)
+* Use Ethereum online compiler called Remix. See [here](https://ethereum.github.io/browser-solidity/#version=soljson-v0.4.18+commit.9cf6e910.js)
 
 Our recommendation is to start with Remix, that is the more simple way.
 
