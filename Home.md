@@ -11,15 +11,15 @@ This work was realized in the context of the teaching unit Software Engineering,
 
 ## Menu
 
-*  Overview of the environment : 
+*  Overview of the environment (better to read that in the following order) : 
    * [Cryptocurrency](https://github.com/Swaxxx/SXP/wiki/Cryptocurrency)
    * [Blockchain](https://github.com/Swaxxx/SXP/wiki/Blockchain)
    * [Mining](https://github.com/Swaxxx/SXP/wiki/Mining)
-   * [Blockchain synchronization](https://github.com/Swaxxx/SXP/wiki/Blockchain-synchronization)
    * [Ethereum](https://github.com/Swaxxx/SXP/wiki/Ethereum)
    * [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract)
    * [Solidity](https://github.com/Swaxxx/SXP/wiki/Solidity)
    * [Geth](https://github.com/Swaxxx/SXP/wiki/Geth)
+   * [Blockchain synchronization](https://github.com/Swaxxx/SXP/wiki/Blockchain-synchronization)
    * [Light Client](https://github.com/Swaxxx/SXP/wiki/Light-Client)
    * [Ethereum Light Client](https://github.com/Swaxxx/SXP/wiki/Ethereum-Light-Client)
 
