@@ -21,7 +21,7 @@ Open a new terminal and type :
 `geth --testnet --syncmode "fast" --cache=512 console`
 
 This will start Geth up in fast sync mode and it will start downloading the Blockchain. It has completed the sync when it has downloaded the latest header. You can check the latest header on the testnet here and then run this command in the geth console :
-`> web3.eth.blockNumber`
+`$ web3.eth.blockNumber`
 
 You can increase the cache size if you have enough RAM in order to reduce sync time.
 Also, you can change the `syncmode` as specified [here](https://github.com/Swaxxx/SXP/wiki/Geth#blockchain-sync-node).
@@ -39,7 +39,7 @@ geth --datadir ./.ethereum/devnet --dev console
 You’ll see there are no blocks syncing :
 
 ```
-> web3.eth.blockNumber
+$ web3.eth.blockNumber
 0
 ```
 
@@ -50,11 +50,11 @@ That’s it, Dev network is set up.
 We need to create an account to mine, and then get Ether.
 
 ```
-> personal.newAccount()
+$ personal.newAccount()
 Passphrase:
 Repeat passphrase:
 “0x...”
-> personal.listAccounts
+$ personal.listAccounts
 [“0x...”]
 ```
 
@@ -64,11 +64,13 @@ You can access to a specified account with the array `eth.accounts`.
 
 So we can check how much Ether we have like this :
 
-`>eth.getBalance(eth.accounts[0])`
+`$ eth.getBalance(eth.accounts[0])`
 
 The answer is 0. To get Ether, we have to mine, even in a test environment.
 
-`> exit`
+`$ exit`
+
+More about accounts management [here](https://github.com/ethereum/go-ethereum/wiki/Manage-your-accounts-(geth--=1.7)).
 
 ## Mining
 
@@ -93,7 +95,7 @@ Connect to the client that is running through the miner :
 and then type like before how much Ether we have :
 
 ```
-> eth.getBalance( eth.accounts[0] )
+$ eth.getBalance( eth.accounts[0] )
 <a big number>
 ```
 
@@ -155,16 +157,16 @@ Copy past the string got Geth and you should see something like this (it can tak
 
 ```
 undefined
-> null [object Object]
+$ null [object Object]
 Contract mined! address: 0x... transactionHash: 0x...
 ```
 
 You can now test if your first contract works like this :
 
 ```
-> greeter.address
+$ greeter.address
 “0x...”
-> greeter.greet();
+$ greeter.greet();
 “Hello world !”
 ```
 
