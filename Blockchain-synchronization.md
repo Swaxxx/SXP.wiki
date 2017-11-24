@@ -7,7 +7,8 @@ The strength of a blockchain system is the faith that no one can modify this fil
 * Bitcoin full node size : ~150GB ([source](https://www.reddit.com/r/Bitcoin/comments/79r0m6/it_takes_only_150gb_and_28hours_to_set_up_a_full))
 * Ethereum full node size : ~400GB ([source](https://etherscan.io/chart/chaindatasizefull))
 * Ethereum fast node size : ~30GB ([source](https://etherscan.io/chart2/chaindatasizefast))
-* Ethereum light node size : ~2GB (personal test)
+* Ethereum main blockchain in light mode size and time : ~1.8GB in 4 hours (source : personal test)
+* Ethereum testnet blockchain in light mode size and time : ~800MO in ~ 1h30m (source : personal test)
 
 Note that Ethereum chain size is bigger because there's the [Smart Contract](https://github.com/Swaxxx/SXP/wiki/Smart-Contract) sizes.
 
