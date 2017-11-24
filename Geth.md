@@ -31,7 +31,7 @@ Note : The commands `geth --full`, `geth --fast` and `geth --light` are now (Get
 
 To see how to sync blockchain with Geth, [see](https://github.com/Swaxxx/SXP/wiki/User-Manual#first-steps--play-with-geth).
 
-### `light` behavior
+### `light` behaviors
 As it's said in the documentation and when light sync is started, the light node is an experimental feature, so it comes with some issues.
 
 * If you have the error message `Failed to retrieve current release`, it doesn't means that the blockchain is corrupted and your not stuck at `IPC endpoint opened` : sometimes it just takes time to begin sync (between 2 and 20 minutes for me, depending of the blockchain).
