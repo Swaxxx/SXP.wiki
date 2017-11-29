@@ -163,8 +163,10 @@ contract = TradeContract
     .send();
 ```
 
+### File `TradeSigner.java`
+
+The TradeSigner class is in charge of the Signature of the Contract, and return a TransactionReceipt of the signature.
+
 ### File `TradeSignatureVerifier.java`
 
-
-
-### File `TradeSigner.java`
+The TradeSignatureVerifier checked if the contract is signed by all the parties.
