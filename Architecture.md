@@ -64,8 +64,47 @@ This class provides some usefull static functions relatives to Ether manipulatio
 
 ### File `EthereumTransactionUtils.java`
 
+This class provides usefull static functions relatives to Ether transaction, like :
+* Transfer Wei from an account to another with the function `transferWei()`.
+* Get the receipt of your transaction with the result Hash with the function `getReceipt()`.
+
 ### File `TradeContract.java`
 
+The TradeContract class is the SmartContract class that contains the ABI code of your Solidity source code.
+It inherit of the Contract class. 
+Each contract class that inherit of Contract class contains one function for each function in the Solidity source code. For example, in the TradeContract.sol, there are the function :
+
+`function isSigned() constant public returns(bool signed)`
+
+that checked if the contract is signed. The corresponding function in our Java contract is therefore :
+
+`public RemoteCall<Bool> isSigned()`
+
+where the called is :
+
+`contract.getContract().sign().send().getValue()` to get the boolean value.
+
+The get a `contract` object, we have to deploy the contract as following :
+
+```java
+contract = TradeContract
+    .deploy(
+        web3j, 
+        credentials, 
+        EthereumConstants.GAS_PRICE, 
+        EthereumConstants.GAS_LIMIT_GREETER_TX,
+        BigInteger.ZERO, 
+        part1,
+        part2,
+        new Utf8String(item1),
+        new Utf8String(item2),
+        new Utf8String(clause1),
+        new Utf8String(clause2))
+    .send();
+```
+
 ### File `TradeSignatureVerifier.java`
+
+
 
 ### File `TradeSigner.java`
