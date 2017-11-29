@@ -28,9 +28,9 @@ This work was realized in the context of the teaching unit Software Engineering,
    * [Code Explanations](https://github.com/Swaxxx/SXP/wiki/Code-Explanations).
    * [Web3j](https://github.com/Swaxxx/SXP/wiki/Web3j)
    * [Tests](https://github.com/Swaxxx/SXP/wiki/Tests)
-       * [Tutorial Geth](https://github.com/Swaxxx/SXP/wiki/Tutorial-Geth)
-       * [Tutorial Web3j](https://github.com/Swaxxx/SXP/wiki/Tutorial-Web3j)
 
 *  Contribute :
    * [TODO](https://github.com/Swaxxx/SXP/wiki/TODO)
    * [User Manual : some tutorials](https://github.com/Swaxxx/SXP/wiki/User-Manual)
+       * [Tutorial Geth](https://github.com/Swaxxx/SXP/wiki/Tutorial-Geth)
+       * [Tutorial Web3j](https://github.com/Swaxxx/SXP/wiki/Tutorial-Web3j)
