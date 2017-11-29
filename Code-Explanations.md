@@ -51,7 +51,7 @@ The TradeContract class is the SmartContract class that contains the ABI code of
 The TradeContract.sol is :
 
 ```js
-pragma solidity ^0.4.13;
+pragma solidity ^0.4.0;
 
 contract Trade {
     struct Member {
@@ -79,7 +79,7 @@ contract Trade {
         
     }
     
-    function getSender() public returns(address add) {
+    function getSender() view public returns(address add) {
         return sender;
     }
     
