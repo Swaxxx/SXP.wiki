@@ -7,6 +7,6 @@ Cryptocurrency transactions are anonymous, untraceable and have created a niche 
 ## Ether
 Ether is a cryptocurrency which was created specifically for the Ethereum's blockchain needs. It is a necessary element -- a fuel -- for operating the distributed application platform Ethereum. It is a form of payment made by the clients of the platform to the machines executing the requested operations. To put it another way, ether is the incentive ensuring that developers write quality applications (wasteful code costs more), and that the network remains healthy (people are compensated for their contributed resources). See [here](http://www.ethdocs.org/en/latest/ether.html) for more.
 
-## Currency unities
+## Currency unity
 The Ether isn't the only unity, in order to talk about more human readable values.
 For more informations, see this [unity converter](https://etherconverter.online/).
