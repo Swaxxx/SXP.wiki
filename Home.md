@@ -24,7 +24,7 @@ This work was realized in the context of the teaching unit Software Engineering,
    * [Ethereum Light Client](https://github.com/Swaxxx/SXP/wiki/Ethereum-Light-Client)
 
 *  Understand the code :
-   * [Architecture](https://github.com/Swaxxx/SXP/wiki/Architecture)
+   * [Architecture and code explanations](https://github.com/Swaxxx/SXP/wiki/Architecture)
    * [Web3j](https://github.com/Swaxxx/SXP/wiki/Web3j)
    * [Tests](https://github.com/Swaxxx/SXP/wiki/Tests)
 
