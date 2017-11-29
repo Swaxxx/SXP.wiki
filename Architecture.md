@@ -21,3 +21,5 @@ For the complete architecture of the project, [see](https://github.com/pja35/SXP
 ### Diagram of classes architecture
 
 ![](https://github.com/Swaxxx/SXP/blob/master/OwnDocuments/Diagrams/OldProjectEthereumJ/ClassDiagram_BlockChain.png)
+
+## module `protocol/impl/blockChain/*`
