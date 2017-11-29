@@ -12,6 +12,7 @@ For the complete architecture of the project, [see](https://github.com/pja35/SXP
 ### `src/test/java`
 * `protocol/impl/blockChain/*` : Some tests
 
+
 ## Diagram of contract signing process
 
 ![](https://github.com/Swaxxx/SXP/blob/master/OwnDocuments/Diagrams/SequenceDiagram_BlockchainSyncTest_Simplified.png)
