@@ -22,4 +22,32 @@ For the complete architecture of the project, [see](https://github.com/pja35/SXP
 
 ![](https://github.com/Swaxxx/SXP/blob/master/OwnDocuments/Diagrams/OldProjectEthereumJ/ClassDiagram_BlockChain.png)
 
-## module `protocol/impl/blockChain/*`
+## Module `protocol/impl/blockChain/*`
+
+### File `BlockChainContract.java`
+
+The blockchain contract is the bridge between the SXP contract and the Ethereum Smart Contract.
+The user specify a ContractEntity that contains all the clauses and parties of the SXP contract and set a EthereumSigner, that deals with the Ethereum SmartContract.
+
+### File `EthereumAccountUtils.java`
+
+This util class contains some static functions relatives to the Ethereum account management.
+
+It's possible to :
+* Ensure that an account have enough Ether to deploy the contract with the function `ensureFunds()`.
+* Get all accounts owned by this Ethereum client that we're connected to with the function `getAccounts()`.
+* Get a specific account by specify the index of the accounts list with the function `getAccount()`. 
+
+### File `EthereumConstants.java`
+
+### File `EthereumContract.java`
+
+### File `EthereumCurrencyUtils.java`
+
+### File `EthereumTransactionUtils.java`
+
+### File `TradeContract.java`
+
+### File `TradeSignatureVerifier.java`
+
+### File `TradeSigner.java`
