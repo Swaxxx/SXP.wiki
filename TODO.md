@@ -1,4 +1,4 @@
-## Fix dependencies conflict of bouncycastle when importing Web3j library.
+## Fix dependencies conflict of bouncycastle when importing Web3j library
 
 JXTA library (used to establish peer-to-peer connection) is imported by the package ```com.kenai.jxse:jxse:2.7``` and depends of package ```bouncycastle:bcprov-jdk15:140```.
 
@@ -16,3 +16,14 @@ There are two tracks :
 But as I saw in my researchs, it doesn't seems possible for two reasons :
    * Gradle, Maven of others similar build automation systems have to principle of fixing dependencies issues by using the last version of the conflicted library.
    * The JCE can only accept one provider at the same time (source : https://docs.oracle.com/javase/8/docs/api/java/security/Security.html#addProvider-java.security.Provider-)
+
+## Update the signing process to multiple
+
+The solidity file is the following : https://github.com/Swaxxx/SXP/blob/master/Contracts/MultipleTradeContract.sol
+
+## Set trade process anonymous and add expiration date to the contract
+
+Both can be done with https://github.com/Swaxxx/SXP/tree/master/Contracts/anonymousvoting-master/anonymousvoting-master that is a fork of the project https://github.com/stonecoldpat/anonymousvoting.
+
+## Infura light client
+Geth support light client with parameter ```--syncmode="light"```. However, although it's nice for desktop, the blockchain stays too big for a mobile solution. In this case, have a look at Infura : https://www.infura.io.
