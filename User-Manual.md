@@ -27,3 +27,8 @@ sudo apt-get install ethereum
 # Tutorials
 ## [Tutorial : Mining and Smart Contract with Geth, in a test blockchain](https://github.com/Swaxxx/SXP/wiki/Tutorial-Geth)
 ## [Tutorial Advanced tutorial : Deploy a Smart Contract from Java code with Web3j](https://github.com/Swaxxx/SXP/wiki/Tutorial-Web3j)
+
+# Usage
+* Create an account as described [here](https://github.com/Swaxxx/SXP/wiki/Tutorial-Geth).
+* Start Geth listening by typing : ```geth --syncmode="light" --rpc --rpcaddr "127.0.0.1" --rpcport "8545"```
+* Launch BlockChainEstablisherTest
