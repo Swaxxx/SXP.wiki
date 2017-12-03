@@ -31,4 +31,4 @@ sudo apt-get install ethereum
 # Usage
 * Create an account as described [here](https://github.com/Swaxxx/SXP/wiki/Tutorial-Geth).
 * Start Geth listening by typing : ```geth --syncmode="light" --rpc --rpcaddr "127.0.0.1" --rpcport "8545"```
-* Launch BlockChainEstablisherTest
+* Launch BlockChainEstablisherTest (didn't work because of dependencies issue, described [here](https://github.com/Swaxxx/SXP/wiki/TODO#fix-dependencies-conflict-of-bouncycastle-when-importing-web3j-library).
