@@ -12,7 +12,7 @@ For more informations see :
 * https://motherboard.vice.com/en_us/article/59zdjq/an-idiots-guide-to-building-an-ethereum-mining-rig
 * https://www.cryptocompare.com/mining/guides/how-to-build-an-ethereum-mining-rig
 
-## Setting up Testnet to sync
+## Setting up Testnet to sync (not necessary for the rest of the tutorial)
 
 Let's set up Testnet to sync and in the meantime we can set up Dev to on our first contract.
 
