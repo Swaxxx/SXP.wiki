@@ -12,6 +12,7 @@ So how to fix that ?
 JXTA is no longer supported and the version 2.7 it's the last version, so it's not possible to update the library.
 There are two tracks :
 * Replace JXTA by an updated library that follow the last version of bouncycastle.
-* Find a way to used two version of bouncycastle for different things. But as I saw in my researchs, it doesn't seems possible for two reasons :
-** Gradle, Maven of others similar build automation systems have to principle of fixing dependencies issues by using the last version of the conflicted library.
-** The JCE can only accept one provider at the same time (source : https://docs.oracle.com/javase/8/docs/api/java/security/Security.html#addProvider-java.security.Provider-)
+* Find a way to used two version of bouncycastle for different things. 
+But as I saw in my researchs, it doesn't seems possible for two reasons :
+   ** Gradle, Maven of others similar build automation systems have to principle of fixing dependencies issues by using the last version of the conflicted library.
+   ** The JCE can only accept one provider at the same time (source : https://docs.oracle.com/javase/8/docs/api/java/security/Security.html#addProvider-java.security.Provider-)
