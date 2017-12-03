@@ -34,3 +34,16 @@ This work was realized in the context of the teaching unit Software Engineering,
    * [User Manual : some tutorials](https://github.com/Swaxxx/SXP/wiki/User-Manual)
        * [Tutorial Geth](https://github.com/Swaxxx/SXP/wiki/Tutorial-Geth)
        * [Tutorial Web3j](https://github.com/Swaxxx/SXP/wiki/Tutorial-Web3j)
+
+
+## Authors
+
+* Doulkifouli ABDALLAH-ALI
+* Jalal RABAHI
+* Trang NGUYEN NGOC BAO
+* Charly LAMOTHE
+
+## Contacts
+
+* Charly LAMOTHE : charly.lamothe@etu.univ-amu.fr
+* Doulkifouli ABDALLAH-ALI : doulkifouli.abdallah-ali@etu.univ-amu.fr
